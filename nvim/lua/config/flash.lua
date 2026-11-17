@@ -7,7 +7,7 @@ require('flash').setup({
   },
   modes = {
     char = {
-      multi_line = false,
+      enabled = false,
     }
   }
 })
